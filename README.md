@@ -31,7 +31,7 @@ clef2026-task1/
 pip install -r requirements.txt
 ```
 
-The dataset is gated — accept the Declaration of Commitment on the
+The dataset is gated - accept the Declaration of Commitment on the
 [HuggingFace page](https://huggingface.co/datasets/sschellhammer/CT26_Task1_SourceRetrievalForScientificWebClaims)
 and log in before running:
 
